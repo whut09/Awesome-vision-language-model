@@ -42,7 +42,7 @@ $added = 0
 foreach ($paper in $papers) {
     $normalizedTitle = Get-NormalizedTitle $paper.Title
     if ($existingTitles.Contains($normalizedTitle)) { continue }
-    $newRows[(Get-PaperSection $paper.Title)].Add("| $Year | $Conference | **$($paper.Title)** | [[paper]($baseUrl$($paper.Href))] | See paper |")
+    $newRows[(Get-PaperSection $paper.Title)].Add("| $Year | $Conference | **$($paper.Title)** | [[paper]($baseUrl$($paper.Href))] | — |")
     [void]$existingTitles.Add($normalizedTitle)
     $added++
 }
