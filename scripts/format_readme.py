@@ -14,12 +14,12 @@ README = Path(__file__).resolve().parent.parent / 'README.md'
 CHANGELOG = README.parent / 'CHANGELOG.md'
 START = '<!-- PAPER_TABLES:START -->'
 END = '<!-- PAPER_TABLES:END -->'
-HEADER = '| Year | Pub | Title | Links | Main Institution |'
-SEPARATOR = '|:---:|:---:|:---|:---:|:---:|'
+HEADER = '| Year | Venue | Paper | Workflow | Added |'
+SEPARATOR = '|:---:|:---:|:---|:---|:---:|'
 
 
 def parse_stats(text):
-    rows = re.findall(r'^\| (\d{4}) \| (\w+) \| \*\*(.+?)\*\* \| (.+?) \| (.+?) \|$', text, re.M)
+    rows = re.findall(r'^\| (\d{4}) \| (\w+) \| (\[[^\n]*?\]\([^)]+\)(?: \[\[code\]\([^)]+\)\])?) \| (.+?) \| (\d{4}-\d{2}-\d{2}) \|$', text, re.M)
     return rows
 
 
@@ -37,7 +37,7 @@ def main():
 
     rows = parse_stats(tables)
     total = len(rows)
-    with_code = sum(1 for r in rows if '[code]' in r[3])
+    with_code = sum(1 for r in rows if '[code]' in r[2] or 'github.com' in r[2])
     pub_counts = Counter(r[1] for r in rows)
     year_counts = Counter(r[0] for r in rows)
 

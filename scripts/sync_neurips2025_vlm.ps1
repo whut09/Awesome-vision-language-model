@@ -68,7 +68,7 @@ foreach ($paper in $papers) {
 
     $section = Get-PaperSection $paper.Title
     $paperUrl = "https://proceedings.neurips.cc$($paper.Href)"
-    $newRows[$section].Add("| 2025 | NeurIPS | **$($paper.Title)** | [[paper]($paperUrl)] | — |")
+    $newRows[$section].Add("| 2025 | NeurIPS | [$($paper.Title)]($paperUrl) | $($paper.Title.Substring(0, [Math]::Min(120, $paper.Title.Length))) | 2026-12-04 |")
     [void]$existingTitles.Add($normalizedTitle)
     $added++
 }

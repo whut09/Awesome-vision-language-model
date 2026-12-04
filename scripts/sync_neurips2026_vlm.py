@@ -146,7 +146,7 @@ def main() -> None:
         if poster_id in code_links:
             links += f' [[code]({code_links[poster_id]})]'
         title = title.replace('|', '\\|')
-        new_rows[paper_section(title)].append(f'| 2026 | NeurIPS | **{title}** | {links} | — |')
+        new_rows[paper_section(title)].append(f'| 2026 | NeurIPS | [{title}]({url}) | {title[:120]} | {today} |')
 
     inserted = 0
     for section in SECTIONS:

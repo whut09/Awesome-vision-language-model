@@ -113,7 +113,7 @@ def main() -> None:
                 continue
             title = title.replace('|', '\\|')
             url = f'https://aclanthology.org/{volume}.{paper_id}/'
-            new_rows[paper_section(title)].append(f'| {year} | {pub} | **{title}** | [[paper]({url})] | — |')
+            new_rows[paper_section(title)].append(f'| {year} | {pub} | [{title}]({url}) | {title[:120]} | {today} |')
             existing.add(normalized_title(title))
             added += 1
 

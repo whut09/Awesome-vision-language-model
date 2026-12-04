@@ -34,7 +34,7 @@ $added = 0
 foreach ($paper in $papers) {
     $normalizedTitle = Get-NormalizedTitle $paper.Title
     if ($existingTitles.Contains($normalizedTitle)) { continue }
-    $newRows[(Get-PaperSection $paper.Title)].Add("| 2025 | ICML | **$($paper.Title)** | [[paper]($($paper.Href))] | — |")
+    $newRows[(Get-PaperSection $paper.Title)].Add("| 2025 | ICML | [$($paper.Title)]($($paper.Href)) | $($paper.Title.Substring(0, [Math]::Min(120, $paper.Title.Length))) | 2026-12-04 |")
     [void]$existingTitles.Add($normalizedTitle)
     $added++
 }

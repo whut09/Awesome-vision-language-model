@@ -86,7 +86,7 @@ foreach ($href in $hrefs) {
     $paperUrl = "https://openaccess.thecvf.com$href" -replace '/papers/', '/html/' -replace '\.pdf$', '.html'
     $title = Get-CitationTitle $paperUrl
     $section = Get-PaperSection $title
-    $newRows[$section].Add("| $Year | $Conference | **$title** | [[paper]($paperUrl)] | — |")
+    $newRows[$section].Add("| $Year | $Conference | [$title]($paperUrl) | $($title.Substring(0, [Math]::Min(120, $title.Length))) | 2026-12-04 |")
     $added++
 }
 

@@ -9,8 +9,12 @@ added in that update.
 - **NeurIPS 2026** — 244 papers from the [official virtual proceedings](https://neurips.cc/virtual/2026/papers.html);
   42 include a GitHub repository (e.g. [CogAlign](https://github.com/ening-open/cogalign),
   [DataComp-VLM](https://github.com/mlfoundations/dcvlm), [LatentRouter](https://github.com/LabRAI/LatentRouter)).
-- **README layout** — added a top overview and per-section paper counts, normalized the
-  institution placeholder to `—` and the venue label `N` to `NeurIPS`; introduced this changelog.
+- **README layout** — rebuilt every table into the `Year | Venue | Paper | Workflow | Added`
+  format: the paper title is itself the link, `Workflow` is a short description derived
+  from the title, and `Added` is the exact date the paper first entered the list
+  (reconstructed from git history). Rows are sorted by year, then Added date. Links to
+  open-source code are kept inside the Paper cell. Added a top overview, per-section
+  counts, and this changelog.
 
 ## 2026-11-12
 
