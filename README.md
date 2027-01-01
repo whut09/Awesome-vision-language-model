@@ -2272,6 +2272,7 @@ _(304 papers)_
 _(372 papers)_
 | Year | Venue | Paper | Workflow | Added |
 |:---:|:---:|:---|:---|:---:|
+| 2026 | ACL | [GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents](https://aclanthology.org/2026.acl-long.1585/) [[code](https://github.com/HATS-ICT/GameplayQA)] | A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D… | 2027-01-01 |
 | 2026 | NeurIPS | [Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video LLMs](https://neurips.cc/virtual/2026/poster/153430) | Which Way Did It Move? Diagnosing and Overcoming Directional Motion… | 2026-12-04 |
 | 2026 | NeurIPS | [When Medical VLMs Stop Understanding: MedTEC-Bench for Probing Semantic Specificity](https://neurips.cc/virtual/2026/poster/139493) | MedTEC-Bench for Probing Semantic Specificity | 2026-12-04 |
 | 2026 | NeurIPS | [When Depth Lies: Benchmarking Vision-Language Models on Mirror-Induced RGB-D Ambiguity](https://neurips.cc/virtual/2026/poster/139413) | Benchmarking Vision-Language Models on Mirror-Induced RGB-D Ambiguity | 2026-12-04 |
